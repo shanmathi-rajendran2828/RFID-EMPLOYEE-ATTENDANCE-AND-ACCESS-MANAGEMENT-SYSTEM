@@ -1,4 +1,4 @@
-/////////HEADER.H//////////                                                                                                                                           #include<lpc21xx.h>
+#include<lpc21xx.h>
 #ifndef HEADER_H
 #define HEADER_H
 #include <LPC21xx.h>
